@@ -1,11 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Westcoast Education erbjuder kurser inom webb och systemutveckling i klassrum och på distans." />
+    <link rel="stylesheet" href="assets/site.css" />
+    <!-- Ordningen på skripten spelar roll: data och hjälpfunktioner måste laddas före sidans egen fil -->
+    <script src="data/courses.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/dom.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <title>Westcoast Education</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="logo" href="index.html">Westcoast Education</a>
+        <ul class="menu">
+          <li><a class="active" href="index.html">Start</a></li>
+          <li><a href="pages/courses/courses.html">Alla kurser</a></li>
+          <li><a href="pages/admin/admin.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Utbildningar inom webb och IT</h1>
+          <p>Westcoast Education har utbildat utvecklare i snart 40 år. Gå kursen i klassrummet norr om Göteborg eller på distans hemifrån.</p>
+          <a class="button" href="pages/courses/courses.html">Se alla kurser</a>
+        </div>
+      </section>
+
+      <section class="container">
+        <h2>Populära kurser</h2>
+        <!-- Korten skapas med JavaScript i app.js -->
+        <div id="popular-courses" class="course-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Westcoast Education · Ett proof of concept för en skoluppgift</p>
+    </footer>
+  </body>
 </html>
