@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Alla kurser som Westcoast Education erbjuder." />
+    <link rel="stylesheet" href="../../assets/site.css" />
+    <!-- Ordningen på skripten spelar roll: data och hjälpfunktioner måste laddas före sidans egen fil -->
+    <script src="../../data/courses.js" defer></script>
+    <script src="../../js/storage.js" defer></script>
+    <script src="../../js/dom.js" defer></script>
+    <script src="./courses.js" defer></script>
+    <title>Alla kurser | Westcoast Education</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="logo" href="../../index.html">Westcoast Education</a>
+        <ul class="menu">
+          <li><a href="../../index.html">Start</a></li>
+          <li><a class="active" href="../../pages/courses/courses.html">Alla kurser</a></li>
+          <li><a href="../../pages/admin/admin.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1>Alla kurser</h1>
+      <p>Klicka på en kurs för att läsa mer och boka en plats.</p>
+      <!-- Korten skapas med JavaScript i courses.js -->
+      <div id="all-courses" class="course-grid"></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Westcoast Education · Ett proof of concept för en skoluppgift</p>
+    </footer>
+  </body>
+</html>
