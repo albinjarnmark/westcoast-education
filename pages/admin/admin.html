@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Administrationsverktyg för att lägga till kurser och se bokningar." />
+    <link rel="stylesheet" href="../../assets/site.css" />
+    <!-- Ordningen på skripten spelar roll: data och hjälpfunktioner måste laddas före sidans egen fil -->
+    <script src="../../data/courses.js" defer></script>
+    <script src="../../js/storage.js" defer></script>
+    <script src="../../js/dom.js" defer></script>
+    <script src="./admin.js" defer></script>
+    <title>Admin | Westcoast Education</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="logo" href="../../index.html">Westcoast Education</a>
+        <ul class="menu">
+          <li><a href="../../index.html">Start</a></li>
+          <li><a href="../../pages/courses/courses.html">Alla kurser</a></li>
+          <li><a class="active" href="../../pages/admin/admin.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1>Administration</h1>
+
+      <section class="admin-form">
+        <h2>Lägg till kurs</h2>
+        <form id="course-form">
+          <label for="course-title">Kurstitel</label>
+          <input type="text" id="course-title" />
+
+          <label for="course-number">Kursnummer</label>
+          <input type="text" id="course-number" />
+
+          <label for="course-days">Antal dagar</label>
+          <input type="number" id="course-days" min="1" />
+
+          <label for="course-price">Kostnad (kr)</label>
+          <input type="number" id="course-price" min="0" />
+
+          <button type="submit" class="button">Spara kurs</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Kurser och bokade kunder</h2>
+        <!-- Listan skapas med JavaScript i admin.js -->
+        <div id="admin-courses"></div>
+      </section>
+    </main>
+
+    <!-- Dialogrutan visar felmeddelanden och bekräftelser, samma som i inköpslistan -->
+    <dialog>
+      <h2 id="message-title"></h2>
+      <p id="message"></p>
+      <button id="close-dialog" class="button">Stäng</button>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>Westcoast Education · Ett proof of concept för en skoluppgift</p>
+    </footer>
+  </body>
+</html>
